@@ -38,6 +38,8 @@
 
 #### [DotNetCore](_posts/DotNetCore)
 
+&emsp;&emsp;[2026-12-04 使用EFCore连接GaussDB执行Linq查询时报函数不支持的解决方法](_posts/DotNetCore/2026-12-04-使用EFCore连接GaussDB执行Linq查询时报函数不支持的解决方法.md)
+
 &emsp;&emsp;[2019-10-22 Json序列化时默认首字母小写和日期格式带T的解决方法](_posts/DotNetCore/2019-10-22-Json序列化时默认首字母小写和日期格式带T的解决方法.md)
 
 &emsp;&emsp;[2019-10-18 通过配置文件修改监听端口](_posts/DotNetCore/2019-10-18-通过配置文件修改监听端口.md)
