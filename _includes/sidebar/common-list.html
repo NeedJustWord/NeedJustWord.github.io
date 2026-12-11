@@ -6,11 +6,17 @@
   {%- assign field = include.field -%}
 {%- endif -%}
 
+{%- assign total_sum = 0 -%}
+{% for key in keys %}
+  {%- assign current_count = site.posts | where: field, key | size -%}
+  {%- assign total_sum = total_sum | plus: current_count -%}
+{% endfor %}
+
 <div class="common-list">
   <ul>
     <li>
       <a href="{{ '/index.html' | relative_url }}">
-        全部<span>{{ site.posts.size }}</span>
+        全部<span>{{ total_sum }}</span>
       </a>
     </li>
 
