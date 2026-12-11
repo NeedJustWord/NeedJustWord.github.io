@@ -52,6 +52,8 @@
 
 #### [Git](_posts/Git)
 
+&emsp;&emsp;[2026-12-11 Fork仓库合并远程仓库的PR](_posts/Git/2026-12-11-Fork仓库合并远程仓库的PR.md)
+
 &emsp;&emsp;[2026-12-10 Fork仓库同步远程仓库的标签](_posts/Git/2026-12-10-Fork仓库同步远程仓库的标签.md)
 
 &emsp;&emsp;[2022-11-14 手动添加Git Bash Here到右键菜单](_posts/Git/2022-11-14-手动添加Git%20Bash%20Here到右键菜单.md)
